@@ -4,7 +4,7 @@ An animated app-download section with dual neutral device mockups.
 
 [Live Spy UI demo](https://spyui.online/blocks/app-download-cta)
 
-![Rendered neutral showcase](preview.png)
+![Rendered showcase with original media](preview-loaded.png)
 
 ## Install
 
@@ -33,10 +33,12 @@ npm install framer-motion@15.0.4 lucide-react@1.97.0
 ```tsx
 import AppDownloadCta from "@/components/app-download-cta";
 
-export default function Example() { return <AppDownloadCta />; }
+export default function Example() {
+  return <AppDownloadCta primaryImage="/demo/app-download-cta/app-light.svg" secondaryImage="/demo/app-download-cta/app-dark.svg" />;
+}
 ```
 
-Sample content and action destinations are illustrative; use your own production copy, authorized assets and links.
+The illustrated previews use original demo-only media. Copy the included `public/demo/` folder into your project, or supply your own authorized image URLs and production links.
 
 ## Props and behavior
 
