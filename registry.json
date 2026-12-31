@@ -1,0 +1,25 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry.json",
+  "name": "app-download-cta",
+  "homepage": "https://spyui.online/blocks/app-download-cta",
+  "items": [
+    {
+      "name": "app-download-cta",
+      "type": "registry:block",
+      "title": "App Download CTA",
+      "description": "An animated app-download section with dual neutral device mockups.",
+      "dependencies": [
+        "framer-motion@15.0.4",
+        "lucide-react@1.97.0"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/app-download-cta.tsx",
+          "type": "registry:component",
+          "target": "@components/app-download-cta.tsx"
+        }
+      ]
+    }
+  ]
+}
